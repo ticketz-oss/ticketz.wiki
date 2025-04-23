@@ -1,4 +1,4 @@
-# Welcome to the ticketz wiki!
+# Bem-vindo ao ticketz wiki documentação pt_BR!
 
 ## Configuração do ambiente de desenvolvimento local
 
